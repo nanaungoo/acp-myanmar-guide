@@ -1,0 +1,18 @@
+[package]
+name = "acp-myanmar-guide-examples"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "agent"
+path = "agent.rs"
+
+[[bin]]
+name = "client"
+path = "client.rs"
+
+[dependencies]
+agent-client-protocol = "0.4"
+serde_json = "1"
+chrono = "0.4"
+tokio = { version = "1", features = ["full"] }

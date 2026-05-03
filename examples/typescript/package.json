@@ -1,0 +1,19 @@
+{
+  "name": "acp-myanmar-guide-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ACP Learning Guide Examples - Myanmar Language",
+  "scripts": {
+    "agent": "tsx examples/typescript/agent.ts",
+    "client": "tsx examples/typescript/client.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "^0.4.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
